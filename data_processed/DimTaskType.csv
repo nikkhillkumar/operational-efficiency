@@ -1,0 +1,7 @@
+task_type,complexity_factor
+Orders,1.0
+Returns,1.2
+Tickets,1.1
+Audits,1.6
+Calls,0.9
+Backlog Cleanup,1.4

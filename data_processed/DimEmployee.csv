@@ -1,0 +1,81 @@
+employee_id,team,role,hourly_cost,contract_hours_per_week
+EMP-0001,Support,Senior Associate,16.48,37.5
+EMP-0002,Back Office,Associate,11.52,37.5
+EMP-0003,Fulfilment,Associate,12.91,37.5
+EMP-0004,Sales Ops,Associate,14.03,30.0
+EMP-0005,Ops,Associate,11.81,37.5
+EMP-0006,Ops,Associate,12.1,37.5
+EMP-0007,Ops,Senior Associate,15.57,40.0
+EMP-0008,Back Office,Associate,12.15,40.0
+EMP-0009,Fulfilment,Senior Associate,14.41,37.5
+EMP-0010,Fulfilment,Associate,12.55,37.5
+EMP-0011,Ops,Associate,11.76,37.5
+EMP-0012,Back Office,Senior Associate,15.83,37.5
+EMP-0013,Fulfilment,Senior Associate,14.86,37.5
+EMP-0014,Ops,Associate,13.58,37.5
+EMP-0015,Ops,Senior Associate,14.95,40.0
+EMP-0016,Ops,Associate,12.27,30.0
+EMP-0017,Support,Associate,13.07,37.5
+EMP-0018,Sales Ops,Associate,11.64,20.0
+EMP-0019,Support,Associate,12.66,37.5
+EMP-0020,Support,Associate,13.41,20.0
+EMP-0021,Fulfilment,Associate,11.37,37.5
+EMP-0022,Ops,Associate,12.63,37.5
+EMP-0023,Support,Associate,12.68,30.0
+EMP-0024,Support,Associate,13.05,37.5
+EMP-0025,Sales Ops,Team Lead,17.63,20.0
+EMP-0026,Fulfilment,Associate,11.58,20.0
+EMP-0027,Ops,Associate,12.87,37.5
+EMP-0028,Sales Ops,Senior Associate,15.71,37.5
+EMP-0029,Sales Ops,Associate,12.68,30.0
+EMP-0030,Ops,Associate,12.74,37.5
+EMP-0031,Fulfilment,Associate,12.02,37.5
+EMP-0032,Ops,Associate,12.66,30.0
+EMP-0033,Ops,Team Lead,18.71,37.5
+EMP-0034,Back Office,Senior Associate,15.0,20.0
+EMP-0035,Back Office,Associate,13.81,20.0
+EMP-0036,Fulfilment,Senior Associate,15.83,37.5
+EMP-0037,Support,Senior Associate,14.67,37.5
+EMP-0038,Ops,Associate,12.96,37.5
+EMP-0039,Fulfilment,Senior Associate,14.82,37.5
+EMP-0040,Support,Associate,13.05,40.0
+EMP-0041,Ops,Senior Associate,16.31,37.5
+EMP-0042,Sales Ops,Senior Associate,14.93,30.0
+EMP-0043,Ops,Associate,13.17,37.5
+EMP-0044,Back Office,Associate,12.79,30.0
+EMP-0045,Support,Associate,13.08,37.5
+EMP-0046,Fulfilment,Associate,13.83,20.0
+EMP-0047,Support,Senior Associate,15.33,20.0
+EMP-0048,Sales Ops,Senior Associate,14.97,40.0
+EMP-0049,Sales Ops,Associate,11.88,37.5
+EMP-0050,Ops,Associate,11.93,37.5
+EMP-0051,Back Office,Associate,12.45,37.5
+EMP-0052,Fulfilment,Associate,12.74,30.0
+EMP-0053,Back Office,Associate,12.69,30.0
+EMP-0054,Back Office,Associate,13.08,30.0
+EMP-0055,Sales Ops,Team Lead,18.51,37.5
+EMP-0056,Back Office,Associate,13.52,37.5
+EMP-0057,Ops,Associate,12.31,37.5
+EMP-0058,Ops,Senior Associate,17.4,30.0
+EMP-0059,Ops,Associate,12.94,40.0
+EMP-0060,Support,Team Lead,17.9,37.5
+EMP-0061,Support,Team Lead,17.75,37.5
+EMP-0062,Support,Associate,12.84,37.5
+EMP-0063,Fulfilment,Associate,12.34,37.5
+EMP-0064,Support,Associate,13.0,30.0
+EMP-0065,Support,Associate,12.83,37.5
+EMP-0066,Sales Ops,Associate,12.45,37.5
+EMP-0067,Ops,Associate,11.91,20.0
+EMP-0068,Fulfilment,Associate,11.44,30.0
+EMP-0069,Ops,Associate,12.19,20.0
+EMP-0070,Back Office,Associate,13.1,20.0
+EMP-0071,Fulfilment,Team Lead,18.65,40.0
+EMP-0072,Ops,Associate,11.63,37.5
+EMP-0073,Ops,Associate,12.62,37.5
+EMP-0074,Fulfilment,Associate,12.77,20.0
+EMP-0075,Fulfilment,Team Lead,17.88,37.5
+EMP-0076,Fulfilment,Associate,12.61,37.5
+EMP-0077,Fulfilment,Senior Associate,15.54,30.0
+EMP-0078,Ops,Senior Associate,14.7,37.5
+EMP-0079,Support,Associate,12.75,37.5
+EMP-0080,Ops,Senior Associate,15.89,37.5
